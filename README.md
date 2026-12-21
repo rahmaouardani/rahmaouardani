@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm rahmaouardani 👋
 
-<!--
-**rahmaouardani/rahmaouardani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile. I'm interested in software development and continuously learning how to build useful, reliable projects.
 
-Here are some ideas to get you started:
+## 🌱 What I'm doing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Exploring new technologies and development tools
+- Building practical projects and improving my coding skills
+- Learning through open-source communities
+
+## 📌 Featured projects
+
+More projects will appear here as I build and publish them.
+
+## 🤝 Let's connect
+
+- [GitHub](https://github.com/rahmaouardani)
+
+## 📊 GitHub activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahmaouardani&show_icons=true&theme=tokyonight)
