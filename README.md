@@ -1,21 +1,11 @@
-# Hi, I'm rahmaouardani 👋
+# Hi, I'm rahma 
 
 Welcome to my GitHub profile. I'm interested in software development and continuously learning how to build useful, reliable projects.
 
-## 🌱 What I'm doing
+## What I'm doing
 
-- Exploring new technologies and development tools
-- Building practical projects and improving my coding skills
-- Learning through open-source communities
+- Exploring new technologies and development tools while building practical projects and improving my coding skills
 
 ## 📌 Featured projects
 
 More projects will appear here as I build and publish them.
-
-## 🤝 Let's connect
-
-- [GitHub](https://github.com/rahmaouardani)
-
-## 📊 GitHub activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahmaouardani&show_icons=true&theme=tokyonight)
