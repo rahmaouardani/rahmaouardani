@@ -1,6 +1,6 @@
 # Hi, I'm rahma 
 
-Welcome to my GitHub profile. I'm interested in software development and continuously learning how to build useful, reliable projects.
+Welcome to my GitHub profile. I'm interested in software development and continuously learning how to build fun projects.
 
 ## What I'm doing
 
