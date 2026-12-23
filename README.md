@@ -7,5 +7,6 @@ Welcome to my GitHub profile. I'm interested in software development and continu
 - Exploring new technologies and development tools while building practical projects and improving my coding skills
 
 ## 📌 Featured projects
+Bouquet-Generator:
+https://bouquet-generator.vercel.app/
 
-More projects will appear here as I build and publish them.
