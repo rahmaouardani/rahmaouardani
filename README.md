@@ -46,7 +46,6 @@ https://bouquet-generator.vercel.app/
 
 ###
 <h2 data-importer="text" align="center"><b>📊Stats</b></h2>
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahmaouardani&theme=dracula&show_icons=true&hide_border=true&layout=compact" alt="rahmaouardani's Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rahmaouardani&theme=dracula&show_icons=true&hide_border=true&layout=compact" alt="rahmaouardani's Top Languages" />
 </p>
