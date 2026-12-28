@@ -4,8 +4,9 @@ Welcome to my GitHub profile. I'm interested in software development and continu
 
 <h2 data-importer="text" align="center"><b>📌Featured Projects</b></h2>
 Bouquet-Generator:
-https://bouquet-generator.vercel.app/
-
+https://bouquet-generator.vercel.app/<br>
+Shop-Pulse-BI:
+https://shop-pulse-bi.vercel.app/
 <h2 data-importer="text" align="center"><b>⚙️Tech Stack</b></h2>
 
 ###
