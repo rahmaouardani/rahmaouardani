@@ -1,6 +1,6 @@
-# Wassup, I'm rahma 💌
+# Hi, I'm rahma 💌
 
-Welcome to my GitHub profile. I'm interested in software development and continuously learning how to build fun projects.
+Welcome to my GitHub profile. I'm interested in software and data engineering.
 
 <h2 data-importer="text" align="center"><b>📌Featured Projects</b></h2>
 Bouquet-Generator:
